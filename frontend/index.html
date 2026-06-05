@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRbank — Management System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated background orbs -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header class="site-header">
+            <div class="logo">
+                <span class="logo-pr">PR</span><span class="logo-bank">bank</span>
+            </div>
+            <div class="header-tagline">Secure · Smart · Simple</div>
+            <div class="header-badge">
+                <span class="pulse-dot"></span> System Online
+            </div>
+        </header>
+
+        <div class="divider"></div>
+
+        <!-- CREATE ACCOUNT SECTION -->
+        <section class="section-block">
+            <div class="section-label">
+                <span class="section-icon">✦</span> Open New Account
+            </div>
+            <div class="form-section">
+                <div class="input-wrapper">
+                    <span class="input-icon">👤</span>
+                    <input type="text" id="name" placeholder="Customer Name">
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-icon">📧</span>
+                    <input type="email" id="email" placeholder="Customer Email">
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-icon">₹</span>
+                    <input type="number" id="balance" placeholder="Initial Balance">
+                </div>
+                <button class="btn-primary" onclick="createAccount()">
+                    <span>Create Account</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- LOAD ACCOUNTS -->
+        <div class="load-row">
+            <button class="btn-load" onclick="getAccounts()">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.36"/></svg>
+                Load All Accounts
+            </button>
+            <div class="accounts-count" id="accounts-count"></div>
+        </div>
+
+        <!-- ACCOUNTS DISPLAY -->
+        <div id="accounts"></div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-pr">PR</span><span class="logo-bank">bank</span>
+            </div>
+            <div class="footer-links">
+                <span>Privacy Policy</span>
+                <span>Terms of Service</span>
+                <span>Support</span>
+                <span>Contact</span>
+            </div>
+            <div class="footer-copy">
+                © 2025 PRbank. All rights reserved. Your finances, secured.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
